@@ -12,10 +12,10 @@ Welcome to the nsc-events-android wiki!
 
 
 ## Purpose
-The repository hosts a NestJS application designed to manage events. It is part of a larger project aimed at providing a comprehensive solution for event management at Seattle Colleges.
+The repository hosts a Next.js application designed to manage events. It is part of a larger project aimed at providing a comprehensive solution for event management at Seattle Colleges.
 
 ## Technologies
-Built using NestJS, the application leverages TypeScript and follows RESTful API principles.
+Built using NextJS, the application leverages TypeScript and follows RESTful API principles.
 
 ## Collaboration
 The repository is open for contributions and aims to be a collaborative effort among students and faculty.
