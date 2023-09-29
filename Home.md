@@ -106,6 +106,8 @@ Details on how to install the app.
 3. Sync Gradle and build the project.
 4. Run the app on an emulator or physical device.
 
+---
+
 ## Tests
 Information on the types of tests available.
 
