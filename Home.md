@@ -22,7 +22,7 @@ This section outlines the development environment and practices.
 
 ---
 ### NSC Mobile App Layout
-This is intended to guide people in the conceptual structure of the app navigation and illustrate where connections to the nest.js api will be needed. The text is hard to read so a pdf is available for download below the picture allowing developers to zoom in and read the notes.
+This is intended to guide people in the conceptual structure of the app navigation and illustrate where connections to the nest.js api endpoints will be needed. The text is hard to read so a pdf is available for download below the picture allowing developers to zoom in and read the notes.
 
 ![NSC Events Mobile 1 0](https://github.com/SeattleColleges/nsc-events-android/assets/64063020/b19b7f9f-af4a-432e-b3bd-28894d983456)
 [NSC Events Mobile 1.0.pdf](https://github.com/SeattleColleges/nsc-events-android/files/12754866/NSC.Events.Mobile.1.0.pdf)
