@@ -89,11 +89,11 @@ Information on configuring authentication features.
 ## Installation
 Details on how to install the app.
 
-## Prerequisites
+### Prerequisites
 - Android Studio
 - JDK 8 or higher
 
-## Steps
+### Steps
 1. Clone the repository 
 > git clone https://github.com/SeattleColleges/nsc-events-android.git
 2. Open the project in Android Studio.
@@ -103,17 +103,17 @@ Details on how to install the app.
 ## Tests
 Information on the types of tests available.
 
-## Prerequisites
+### Prerequisites
 - Android Studio
 - Emulator or physical device
 
-## Running Unit Tests
+### Running Unit Tests
 Instructions for running unit tests.
 
-## Running Snapshot Tests
+### Running Snapshot Tests
 Instructions for running snapshot tests.
 
-## Running Test Coverage
+### Running Test Coverage
 Instructions for running test coverage reports.
 
 ---
@@ -123,5 +123,5 @@ Instructions for running test coverage reports.
 ## Usage
 Information on how to use the app.
 
-## Starting the Application
+### Starting the Application
 Instructions for starting the application.
