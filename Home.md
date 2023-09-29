@@ -21,7 +21,13 @@ This section outlines the development environment and practices.
 [GitHub Flow Branching Strategy.pdf](https://github.com/SeattleColleges/nsc-events-android/files/12754704/GitHub.Flow.Branching.Strategy.pdf)
 
 ---
+### NSC Mobile App Layout
+This is intended to guide people in the conceptual structure of the app navigation and illustrate where connections to the nest.js api will be needed.
 
+![NSC Events Mobile 1 0](https://github.com/SeattleColleges/nsc-events-android/assets/64063020/b19b7f9f-af4a-432e-b3bd-28894d983456)
+[NSC Events Mobile 1.0.pdf](https://github.com/SeattleColleges/nsc-events-android/files/12754866/NSC.Events.Mobile.1.0.pdf)
+
+---
 
 ## Purpose
 The purpose of this app is to provide an easy way to track and manage events for North Seattle College.
