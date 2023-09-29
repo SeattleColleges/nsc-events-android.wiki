@@ -14,6 +14,7 @@ This section outlines the development environment and practices.
 
 
 ### Git Branching Strategy
+
 The text may be hard to read so a pdf is available for download below the picture allowing developers to zoom in and read the notes. Also, you can right-click and open in a new tab.
 
 ![GitHub Flow Branching Strategy](https://github.com/SeattleColleges/nsc-events-android/assets/64063020/9760692c-6e54-489f-a710-90970dee2460)
