@@ -126,7 +126,6 @@ Instructions for running test coverage reports.
 
 # Usage
 
-## Usage
 Information on how to use the app.
 
 ### Starting the Application
