@@ -7,8 +7,9 @@ Welcome to the nsc-events-android wiki!
 
 ## Development
 This section outlines the development environment and practices.
+* [User Story & Issue Naming Conventions](https://github.com/SeattleColleges/nsc-events/wiki/User-Story-&-Issue-Naming-Conventions#user-story-naming-convention)
 * [Git Branch Naming Convention](https://github.com/SeattleColleges/nsc-events/wiki/Development#git-branch-naming-convention)
-* [Pull Request Guidelines](https://github.com/SeattleColleges/belindas-closet/wiki/Push-Pull-Request-Guidelines)
+* [Pull Request Guidelines](https://github.com/SeattleColleges/nsc-events/wiki/Push-Pull-Request-Guidelines#title)
 
 ---
 
