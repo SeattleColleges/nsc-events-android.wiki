@@ -42,6 +42,5 @@ The purpose of this app is to provide an easy way to track and manage events for
 
 ## Collaboration
 The repository is open for contributions and aims to be a collaborative effort among students and faculty.
-TODO: Information on how to collaborate on this project.
 
 ---
