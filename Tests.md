@@ -6,7 +6,14 @@ Information on the types of tests available.
 - Emulator or physical device
 
 ### Running Unit Tests
-Instructions for running unit tests.
+1. In your project folder, go to the _**app/src**_ folder
+2. Right click the _**test [unitTest]**_ folder
+3. Select _**Run 'Tests in 'nsc-events...'**_
+
+### Running Instrumented Tests
+1. In your project folder, go to the _**app/src**_ folder
+2. Right click the _**androidTest**_ folder
+3. Select _**Run 'All Tests'**_
 
 ### Running Snapshot Tests
 Instructions for running snapshot tests.
